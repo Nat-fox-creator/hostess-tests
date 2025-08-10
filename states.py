@@ -1,0 +1,5 @@
+# states.py
+SELECT_HALL, DATE, TIME, NAME, PHONE, GUESTS, PREFERENCES, TABLE_SELECTION, CONFIRMATION, SHARE = range(10)
+
+# Состояния для language_handler
+SET_LANGUAGE, PRIVACY, BONUS = range(3)

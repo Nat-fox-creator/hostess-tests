@@ -1,0 +1,15 @@
+# Исключаем файл .env
+.env
+
+# Исключаем временные файлы Python
+__pycache__/
+*.pyc
+
+# Исключаем логи
+*.log
+
+# Исключаем файлы IDEA (если используете PyCharm)
+.idea/
+
+# Исключаем файлы Jupyter Notebook
+.ipynb_checkpoints/
